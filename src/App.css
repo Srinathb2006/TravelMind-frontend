@@ -1,0 +1,332 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    color: #ffffff;
+    background: #000000;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    min-width: 320px;
+    min-height: 100vh;
+    margin: 0;
+    color: #ffffff;
+    background: #000000;
+    text-rendering: geometricPrecision;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  button,
+  input,
+  select,
+  textarea {
+    font: inherit;
+  }
+  ::selection {
+    color: #000000;
+    background: #ffffff;
+  }
+
+  body::before {
+    position: fixed;
+    inset: 0;
+    z-index: -2;
+    pointer-events: none;
+    content: "";
+    background-image:
+      linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+    background-position: 0 0;
+    background-size: 72px 72px;
+    mask-image:
+      radial-gradient(circle at 50% 20%, rgba(0, 0, 0, 0.86), transparent 68%),
+      linear-gradient(to bottom, rgba(0, 0, 0, 0.88), transparent 86%);
+    will-change: background-position;
+    animation: global-grid-drift 28s linear infinite;
+  }
+
+  body::after {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    content: "";
+    background:
+      radial-gradient(circle at 16% 18%, rgba(255, 255, 255, 0.13), transparent 24rem),
+      radial-gradient(circle at 84% 14%, rgba(204, 204, 204, 0.09), transparent 26rem),
+      radial-gradient(circle at 64% 86%, rgba(136, 136, 136, 0.08), transparent 30rem),
+      linear-gradient(120deg, transparent 0 38%, rgba(255, 255, 255, 0.04) 50%, transparent 64%);
+    filter: blur(2px);
+    transform: translate3d(0, 0, 0);
+    will-change: transform, opacity;
+    animation: grayscale-mesh 22s ease-in-out infinite alternate;
+  }
+}
+
+@layer components {
+  .app-background::before {
+    position: fixed;
+    inset: -20%;
+    z-index: 0;
+    pointer-events: none;
+    content: "";
+    background:
+      conic-gradient(from 180deg at 50% 50%, transparent, rgba(255, 255, 255, 0.06), transparent 28%, rgba(204, 204, 204, 0.045), transparent 62%, rgba(136, 136, 136, 0.04), transparent);
+    opacity: 0.5;
+    filter: blur(54px);
+    transform: translate3d(0, 0, 0);
+    will-change: transform;
+    animation: mesh-orbit 30s ease-in-out infinite alternate;
+  }
+
+  #travelmind-particles {
+    position: fixed !important;
+    inset: 0 !important;
+    z-index: 0 !important;
+    width: 100%;
+    height: 100%;
+  }
+
+  #travelmind-particles canvas {
+    display: block;
+    filter:
+      drop-shadow(0 0 8px rgba(255, 255, 255, 0.34))
+      drop-shadow(0 0 18px rgba(255, 255, 255, 0.12));
+    opacity: 1;
+  }
+
+  .app-background > * {
+    position: relative;
+    z-index: 1;
+  }
+
+  .hero-section {
+    isolation: isolate;
+  }
+
+  .hero-section::before {
+    position: absolute;
+    inset: 8% 8% auto;
+    height: 42%;
+    z-index: 0;
+    pointer-events: none;
+    content: "";
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.16), transparent 58%);
+    filter: blur(70px);
+    opacity: 0.6;
+  }
+
+  .hero-grid {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    background-image:
+      linear-gradient(rgba(255, 255, 255, 0.07) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.07) 1px, transparent 1px);
+    background-position: 50% 50%;
+    background-size: 72px 72px;
+    mask-image:
+      radial-gradient(circle at center, rgba(0, 0, 0, 0.9), transparent 70%),
+      linear-gradient(to bottom, transparent 0%, black 18%, black 78%, transparent 100%);
+    opacity: 0.44;
+    transform: perspective(900px) rotateX(58deg) scale(1.35);
+    transform-origin: center bottom;
+    will-change: background-position, transform;
+    animation: grid-drift 18s linear infinite;
+  }
+
+  .hero-particles {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    overflow: hidden;
+  }
+
+  .hero-particles span {
+    position: absolute;
+    width: 3px;
+    height: 3px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.78);
+    box-shadow: 0 0 22px rgba(255, 255, 255, 0.34);
+    opacity: 0.42;
+    will-change: transform, opacity;
+    animation: particle-float 10s ease-in-out infinite alternate;
+  }
+
+  .hero-particles span:nth-child(1) {
+    top: 24%;
+    left: 12%;
+    animation-duration: 11s;
+  }
+
+  .hero-particles span:nth-child(2) {
+    top: 18%;
+    left: 74%;
+    animation-duration: 14s;
+    animation-delay: -3s;
+  }
+
+  .hero-particles span:nth-child(3) {
+    top: 62%;
+    left: 18%;
+    animation-duration: 13s;
+    animation-delay: -5s;
+  }
+
+  .hero-particles span:nth-child(4) {
+    top: 70%;
+    left: 82%;
+    animation-duration: 12s;
+    animation-delay: -2s;
+  }
+
+  .hero-particles span:nth-child(5) {
+    top: 40%;
+    left: 90%;
+    animation-duration: 16s;
+    animation-delay: -6s;
+  }
+
+  .hero-particles span:nth-child(6) {
+    top: 82%;
+    left: 48%;
+    animation-duration: 15s;
+    animation-delay: -4s;
+  }
+
+  .scroll-indicator span {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .scroll-indicator span::after {
+    position: absolute;
+    top: -40%;
+    left: 0;
+    width: 100%;
+    height: 45%;
+    content: "";
+    background: #ffffff;
+    animation: scroll-line 1.8s ease-in-out infinite;
+  }
+}
+
+@layer utilities {
+  @keyframes reveal-up {
+    from {
+      opacity: 0;
+      transform: translateY(18px);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes ambient-shift {
+    from {
+      opacity: 0.7;
+      transform: translate3d(-1%, -1%, 0) scale(1);
+    }
+
+    to {
+      opacity: 1;
+      transform: translate3d(1%, 1%, 0) scale(1.03);
+    }
+  }
+
+  @keyframes global-grid-drift {
+    from {
+      background-position: 0 0;
+    }
+
+    to {
+      background-position: 72px 72px;
+    }
+  }
+
+  @keyframes grayscale-mesh {
+    from {
+      opacity: 0.72;
+      transform: translate3d(-2%, -1%, 0) scale(1);
+    }
+
+    to {
+      opacity: 0.96;
+      transform: translate3d(2%, 1.5%, 0) scale(1.06);
+    }
+  }
+
+  @keyframes mesh-orbit {
+    from {
+      transform: translate3d(-4%, -2%, 0) rotate(0deg) scale(1);
+    }
+
+    to {
+      transform: translate3d(4%, 3%, 0) rotate(10deg) scale(1.08);
+    }
+  }
+
+  @keyframes grid-drift {
+    from {
+      background-position: 50% 50%;
+    }
+
+    to {
+      background-position: 50% calc(50% + 72px);
+    }
+  }
+
+  @keyframes particle-float {
+    from {
+      transform: translate3d(0, 0, 0) scale(1);
+      opacity: 0.18;
+    }
+
+    to {
+      transform: translate3d(28px, -38px, 0) scale(1.7);
+      opacity: 0.58;
+    }
+  }
+
+  @keyframes scroll-line {
+    from {
+      transform: translateY(0);
+      opacity: 0;
+    }
+
+    35% {
+      opacity: 1;
+    }
+
+    to {
+      transform: translateY(145%);
+      opacity: 0;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 1ms !important;
+      animation-iteration-count: 1 !important;
+      scroll-behavior: auto !important;
+      transition-duration: 1ms !important;
+    }
+  }
+}

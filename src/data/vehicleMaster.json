@@ -1,0 +1,1402 @@
+[
+  {
+    "VehicleName": "Maruti Swift",
+    "VehicleType": "Car",
+    "EngineCC": 1197.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 24.8
+  },
+  {
+    "VehicleName": "Maruti Dzire",
+    "VehicleType": "Car",
+    "EngineCC": 1197.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 24.8
+  },
+  {
+    "VehicleName": "Maruti Wagon R",
+    "VehicleType": "Car",
+    "EngineCC": 1197.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 25.19
+  },
+  {
+    "VehicleName": "Maruti Baleno",
+    "VehicleType": "Car",
+    "EngineCC": 1197.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 22.35
+  },
+  {
+    "VehicleName": "Maruti Fronx",
+    "VehicleType": "SUV",
+    "EngineCC": 998.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 22.89
+  },
+  {
+    "VehicleName": "Maruti Brezza",
+    "VehicleType": "SUV",
+    "EngineCC": 1462.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 17.38
+  },
+  {
+    "VehicleName": "Maruti Ertiga",
+    "VehicleType": "MPV",
+    "EngineCC": 1462.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 20.51
+  },
+  {
+    "VehicleName": "Maruti XL6",
+    "VehicleType": "MPV",
+    "EngineCC": 1462.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 20.97
+  },
+  {
+    "VehicleName": "Maruti Grand Vitara",
+    "VehicleType": "SUV",
+    "EngineCC": 1462.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 19.38
+  },
+  {
+    "VehicleName": "Maruti Jimny",
+    "VehicleType": "SUV",
+    "EngineCC": 1462.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 16.94
+  },
+  {
+    "VehicleName": "Maruti Celerio",
+    "VehicleType": "Car",
+    "EngineCC": 998.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 25.24
+  },
+  {
+    "VehicleName": "Maruti Alto K10",
+    "VehicleType": "Car",
+    "EngineCC": 998.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 24.39
+  },
+  {
+    "VehicleName": "Maruti S-Presso",
+    "VehicleType": "Car",
+    "EngineCC": 998.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 24.12
+  },
+  {
+    "VehicleName": "Maruti Ignis",
+    "VehicleType": "Car",
+    "EngineCC": 1197.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 20.89
+  },
+  {
+    "VehicleName": "Maruti Ciaz",
+    "VehicleType": "Car",
+    "EngineCC": 1462.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 20.65
+  },
+  {
+    "VehicleName": "Maruti Invicto",
+    "VehicleType": "MPV",
+    "EngineCC": 1987.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 23.24
+  },
+  {
+    "VehicleName": "Maruti Eeco",
+    "VehicleType": "Van",
+    "EngineCC": 1197.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 19.71
+  },
+  {
+    "VehicleName": "Hyundai Creta",
+    "VehicleType": "SUV",
+    "EngineCC": 1497.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 17.4
+  },
+  {
+    "VehicleName": "Hyundai Venue",
+    "VehicleType": "SUV",
+    "EngineCC": 998.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 18.1
+  },
+  {
+    "VehicleName": "Hyundai Exter",
+    "VehicleType": "SUV",
+    "EngineCC": 1197.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 19.4
+  },
+  {
+    "VehicleName": "Hyundai i20",
+    "VehicleType": "Car",
+    "EngineCC": 1197.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 20.0
+  },
+  {
+    "VehicleName": "Hyundai Grand i10 Nios",
+    "VehicleType": "Car",
+    "EngineCC": 1197.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 18.0
+  },
+  {
+    "VehicleName": "Hyundai Aura",
+    "VehicleType": "Car",
+    "EngineCC": 1197.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 20.5
+  },
+  {
+    "VehicleName": "Hyundai Verna",
+    "VehicleType": "Car",
+    "EngineCC": 1497.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 20.6
+  },
+  {
+    "VehicleName": "Hyundai Alcazar",
+    "VehicleType": "SUV",
+    "EngineCC": 1497.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 18.1
+  },
+  {
+    "VehicleName": "Hyundai Tucson",
+    "VehicleType": "SUV",
+    "EngineCC": 1999.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 13.0
+  },
+  {
+    "VehicleName": "Hyundai i20 N Line",
+    "VehicleType": "Car",
+    "EngineCC": 998.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 20.0
+  },
+  {
+    "VehicleName": "Tata Punch",
+    "VehicleType": "SUV",
+    "EngineCC": 1199.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 18.97
+  },
+  {
+    "VehicleName": "Tata Nexon",
+    "VehicleType": "SUV",
+    "EngineCC": 1199.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 17.44
+  },
+  {
+    "VehicleName": "Tata Altroz",
+    "VehicleType": "Car",
+    "EngineCC": 1199.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 19.33
+  },
+  {
+    "VehicleName": "Tata Tiago",
+    "VehicleType": "Car",
+    "EngineCC": 1199.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 19.0
+  },
+  {
+    "VehicleName": "Tata Tigor",
+    "VehicleType": "Car",
+    "EngineCC": 1199.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 19.28
+  },
+  {
+    "VehicleName": "Tata Harrier",
+    "VehicleType": "SUV",
+    "EngineCC": 1956.0,
+    "FuelType": "Diesel",
+    "ReferenceMileage": 16.8
+  },
+  {
+    "VehicleName": "Tata Safari",
+    "VehicleType": "SUV",
+    "EngineCC": 1956.0,
+    "FuelType": "Diesel",
+    "ReferenceMileage": 16.3
+  },
+  {
+    "VehicleName": "Tata Curvv",
+    "VehicleType": "SUV",
+    "EngineCC": 1199.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 13.0
+  },
+  {
+    "VehicleName": "Tata Tiago NRG",
+    "VehicleType": "Car",
+    "EngineCC": 1199.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 20.0
+  },
+  {
+    "VehicleName": "Mahindra Scorpio",
+    "VehicleType": "SUV",
+    "EngineCC": 2184.0,
+    "FuelType": "Diesel",
+    "ReferenceMileage": 15.0
+  },
+  {
+    "VehicleName": "Mahindra Scorpio N",
+    "VehicleType": "SUV",
+    "EngineCC": 2184.0,
+    "FuelType": "Diesel",
+    "ReferenceMileage": 15.0
+  },
+  {
+    "VehicleName": "Mahindra XUV700",
+    "VehicleType": "SUV",
+    "EngineCC": 1997.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 15.0
+  },
+  {
+    "VehicleName": "Mahindra Thar",
+    "VehicleType": "SUV",
+    "EngineCC": 1997.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 15.2
+  },
+  {
+    "VehicleName": "Mahindra Thar Roxx",
+    "VehicleType": "SUV",
+    "EngineCC": 1997.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 15.0
+  },
+  {
+    "VehicleName": "Mahindra XUV 3XO",
+    "VehicleType": "SUV",
+    "EngineCC": 1197.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 18.2
+  },
+  {
+    "VehicleName": "Mahindra Bolero",
+    "VehicleType": "SUV",
+    "EngineCC": 1493.0,
+    "FuelType": "Diesel",
+    "ReferenceMileage": 16.0
+  },
+  {
+    "VehicleName": "Mahindra Bolero Neo",
+    "VehicleType": "SUV",
+    "EngineCC": 1493.0,
+    "FuelType": "Diesel",
+    "ReferenceMileage": 17.3
+  },
+  {
+    "VehicleName": "Mahindra Marazzo",
+    "VehicleType": "MPV",
+    "EngineCC": 1497.0,
+    "FuelType": "Diesel",
+    "ReferenceMileage": 17.3
+  },
+  {
+    "VehicleName": "Mahindra XUV400",
+    "VehicleType": "SUV",
+    "EngineCC": 0.0,
+    "FuelType": "Electric",
+    "ReferenceMileage": 0.0
+  },
+  {
+    "VehicleName": "Toyota Innova Crysta",
+    "VehicleType": "MPV",
+    "EngineCC": 2393.0,
+    "FuelType": "Diesel",
+    "ReferenceMileage": 15.6
+  },
+  {
+    "VehicleName": "Toyota Innova Hycross",
+    "VehicleType": "MPV",
+    "EngineCC": 1987.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 16.13
+  },
+  {
+    "VehicleName": "Toyota Fortuner",
+    "VehicleType": "SUV",
+    "EngineCC": 2755.0,
+    "FuelType": "Diesel",
+    "ReferenceMileage": 14.6
+  },
+  {
+    "VehicleName": "Toyota Urban Cruiser Hyryder",
+    "VehicleType": "SUV",
+    "EngineCC": 1462.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 21.12
+  },
+  {
+    "VehicleName": "Toyota Glanza",
+    "VehicleType": "Car",
+    "EngineCC": 1197.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 22.35
+  },
+  {
+    "VehicleName": "Toyota Rumion",
+    "VehicleType": "MPV",
+    "EngineCC": 1462.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 20.51
+  },
+  {
+    "VehicleName": "Toyota Hilux",
+    "VehicleType": "Pickup",
+    "EngineCC": 2755.0,
+    "FuelType": "Diesel",
+    "ReferenceMileage": 13.9
+  },
+  {
+    "VehicleName": "Honda City",
+    "VehicleType": "Car",
+    "EngineCC": 1498.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 17.8
+  },
+  {
+    "VehicleName": "Honda Amaze",
+    "VehicleType": "Car",
+    "EngineCC": 1199.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 18.6
+  },
+  {
+    "VehicleName": "Honda Elevate",
+    "VehicleType": "SUV",
+    "EngineCC": 1498.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 15.3
+  },
+  {
+    "VehicleName": "Honda City e:HEV",
+    "VehicleType": "Car",
+    "EngineCC": 1498.0,
+    "FuelType": "Petrol Hybrid",
+    "ReferenceMileage": 26.5
+  },
+  {
+    "VehicleName": "Kia Seltos",
+    "VehicleType": "SUV",
+    "EngineCC": 1497.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 17.7
+  },
+  {
+    "VehicleName": "Kia Sonet",
+    "VehicleType": "SUV",
+    "EngineCC": 1197.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 18.7
+  },
+  {
+    "VehicleName": "Kia Carens",
+    "VehicleType": "MPV",
+    "EngineCC": 1497.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 16.5
+  },
+  {
+    "VehicleName": "Kia Carnival",
+    "VehicleType": "MPV",
+    "EngineCC": 2151.0,
+    "FuelType": "Diesel",
+    "ReferenceMileage": 13.9
+  },
+  {
+    "VehicleName": "Kia Syros",
+    "VehicleType": "SUV",
+    "EngineCC": 1197.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 18.2
+  },
+  {
+    "VehicleName": "MG Hector",
+    "VehicleType": "SUV",
+    "EngineCC": 1451.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 13.8
+  },
+  {
+    "VehicleName": "MG Astor",
+    "VehicleType": "SUV",
+    "EngineCC": 1349.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 15.4
+  },
+  {
+    "VehicleName": "MG Gloster",
+    "VehicleType": "SUV",
+    "EngineCC": 1996.0,
+    "FuelType": "Diesel",
+    "ReferenceMileage": 13.9
+  },
+  {
+    "VehicleName": "MG Comet EV",
+    "VehicleType": "Car",
+    "EngineCC": 0.0,
+    "FuelType": "Electric",
+    "ReferenceMileage": 0.0
+  },
+  {
+    "VehicleName": "Volkswagen Virtus",
+    "VehicleType": "Car",
+    "EngineCC": 1498.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 19.4
+  },
+  {
+    "VehicleName": "Volkswagen Taigun",
+    "VehicleType": "SUV",
+    "EngineCC": 1498.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 19.0
+  },
+  {
+    "VehicleName": "Volkswagen Tiguan",
+    "VehicleType": "SUV",
+    "EngineCC": 1984.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 12.65
+  },
+  {
+    "VehicleName": "Skoda Slavia",
+    "VehicleType": "Car",
+    "EngineCC": 1498.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 19.0
+  },
+  {
+    "VehicleName": "Skoda Kushaq",
+    "VehicleType": "SUV",
+    "EngineCC": 1498.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 18.6
+  },
+  {
+    "VehicleName": "Skoda Kodiaq",
+    "VehicleType": "SUV",
+    "EngineCC": 1984.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 12.9
+  },
+  {
+    "VehicleName": "Renault Kwid",
+    "VehicleType": "Car",
+    "EngineCC": 999.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 22.0
+  },
+  {
+    "VehicleName": "Renault Triber",
+    "VehicleType": "MPV",
+    "EngineCC": 999.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 20.0
+  },
+  {
+    "VehicleName": "Renault Kiger",
+    "VehicleType": "SUV",
+    "EngineCC": 999.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 19.17
+  },
+  {
+    "VehicleName": "Nissan Magnite",
+    "VehicleType": "SUV",
+    "EngineCC": 999.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 19.9
+  },
+  {
+    "VehicleName": "Citroen C3",
+    "VehicleType": "Car",
+    "EngineCC": 1198.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 19.8
+  },
+  {
+    "VehicleName": "Citroen C3 Aircross",
+    "VehicleType": "SUV",
+    "EngineCC": 1199.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 18.5
+  },
+  {
+    "VehicleName": "Jeep Compass",
+    "VehicleType": "SUV",
+    "EngineCC": 1956.0,
+    "FuelType": "Diesel",
+    "ReferenceMileage": 17.1
+  },
+  {
+    "VehicleName": "Jeep Meridian",
+    "VehicleType": "SUV",
+    "EngineCC": 1956.0,
+    "FuelType": "Diesel",
+    "ReferenceMileage": 16.2
+  },
+  {
+    "VehicleName": "Jeep Wrangler",
+    "VehicleType": "SUV",
+    "EngineCC": 1995.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 10.6
+  },
+  {
+    "VehicleName": "Force Gurkha",
+    "VehicleType": "SUV",
+    "EngineCC": 2596.0,
+    "FuelType": "Diesel",
+    "ReferenceMileage": 9.0
+  },
+  {
+    "VehicleName": "Isuzu D-Max",
+    "VehicleType": "Pickup",
+    "EngineCC": 1898.0,
+    "FuelType": "Diesel",
+    "ReferenceMileage": 12.4
+  },
+  {
+    "VehicleName": "Isuzu MU-X",
+    "VehicleType": "SUV",
+    "EngineCC": 1898.0,
+    "FuelType": "Diesel",
+    "ReferenceMileage": 13.0
+  },
+  {
+    "VehicleName": "Nissan X-Trail",
+    "VehicleType": "SUV",
+    "EngineCC": 1498.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 13.7
+  },
+  {
+    "VehicleName": "Toyota Camry",
+    "VehicleType": "Car",
+    "EngineCC": 2487.0,
+    "FuelType": "Petrol Hybrid",
+    "ReferenceMileage": 19.1
+  },
+  {
+    "VehicleName": "Toyota Vellfire",
+    "VehicleType": "MPV",
+    "EngineCC": 2487.0,
+    "FuelType": "Petrol Hybrid",
+    "ReferenceMileage": 19.28
+  },
+  {
+    "VehicleName": "Kia Sonet Diesel",
+    "VehicleType": "SUV",
+    "EngineCC": 1493.0,
+    "FuelType": "Diesel",
+    "ReferenceMileage": 22.3
+  },
+  {
+    "VehicleName": "Hyundai Venue Diesel",
+    "VehicleType": "SUV",
+    "EngineCC": 1493.0,
+    "FuelType": "Diesel",
+    "ReferenceMileage": 22.7
+  },
+  {
+    "VehicleName": "Hyundai Creta Diesel",
+    "VehicleType": "SUV",
+    "EngineCC": 1493.0,
+    "FuelType": "Diesel",
+    "ReferenceMileage": 21.8
+  },
+  {
+    "VehicleName": "Hyundai Alcazar Diesel",
+    "VehicleType": "SUV",
+    "EngineCC": 1493.0,
+    "FuelType": "Diesel",
+    "ReferenceMileage": 20.4
+  },
+  {
+    "VehicleName": "Tata Nexon Diesel",
+    "VehicleType": "SUV",
+    "EngineCC": 1497.0,
+    "FuelType": "Diesel",
+    "ReferenceMileage": 23.2
+  },
+  {
+    "VehicleName": "Tata Altroz Diesel",
+    "VehicleType": "Car",
+    "EngineCC": 1497.0,
+    "FuelType": "Diesel",
+    "ReferenceMileage": 23.0
+  },
+  {
+    "VehicleName": "Mahindra XUV700 Diesel",
+    "VehicleType": "SUV",
+    "EngineCC": 2198.0,
+    "FuelType": "Diesel",
+    "ReferenceMileage": 17.0
+  },
+  {
+    "VehicleName": "Mahindra Scorpio N Diesel",
+    "VehicleType": "SUV",
+    "EngineCC": 2198.0,
+    "FuelType": "Diesel",
+    "ReferenceMileage": 16.6
+  },
+  {
+    "VehicleName": "Mahindra Thar Diesel",
+    "VehicleType": "SUV",
+    "EngineCC": 2184.0,
+    "FuelType": "Diesel",
+    "ReferenceMileage": 15.2
+  },
+  {
+    "VehicleName": "Toyota Innova Hycross Hybrid",
+    "VehicleType": "MPV",
+    "EngineCC": 1987.0,
+    "FuelType": "Petrol Hybrid",
+    "ReferenceMileage": 21.1
+  },
+  {
+    "VehicleName": "Maruti Grand Vitara Hybrid",
+    "VehicleType": "SUV",
+    "EngineCC": 1462.0,
+    "FuelType": "Petrol Hybrid",
+    "ReferenceMileage": 27.97
+  },
+  {
+    "VehicleName": "Maruti Brezza CNG",
+    "VehicleType": "SUV",
+    "EngineCC": 1462.0,
+    "FuelType": "CNG",
+    "ReferenceMileage": 25.51
+  },
+  {
+    "VehicleName": "Maruti Swift CNG",
+    "VehicleType": "Car",
+    "EngineCC": 1197.0,
+    "FuelType": "CNG",
+    "ReferenceMileage": 32.85
+  },
+  {
+    "VehicleName": "Maruti Dzire CNG",
+    "VehicleType": "Car",
+    "EngineCC": 1197.0,
+    "FuelType": "CNG",
+    "ReferenceMileage": 33.73
+  },
+  {
+    "VehicleName": "Maruti Baleno CNG",
+    "VehicleType": "Car",
+    "EngineCC": 1197.0,
+    "FuelType": "CNG",
+    "ReferenceMileage": 30.61
+  },
+  {
+    "VehicleName": "Maruti Ertiga CNG",
+    "VehicleType": "MPV",
+    "EngineCC": 1462.0,
+    "FuelType": "CNG",
+    "ReferenceMileage": 26.11
+  },
+  {
+    "VehicleName": "Maruti Fronx CNG",
+    "VehicleType": "SUV",
+    "EngineCC": 1197.0,
+    "FuelType": "CNG",
+    "ReferenceMileage": 28.51
+  },
+  {
+    "VehicleName": "Hyundai Exter CNG",
+    "VehicleType": "SUV",
+    "EngineCC": 1197.0,
+    "FuelType": "CNG",
+    "ReferenceMileage": 27.1
+  },
+  {
+    "VehicleName": "Hyundai Grand i10 Nios CNG",
+    "VehicleType": "Car",
+    "EngineCC": 1197.0,
+    "FuelType": "CNG",
+    "ReferenceMileage": 27.0
+  },
+  {
+    "VehicleName": "Hyundai Aura CNG",
+    "VehicleType": "Car",
+    "EngineCC": 1197.0,
+    "FuelType": "CNG",
+    "ReferenceMileage": 28.0
+  },
+  {
+    "VehicleName": "Tata Punch CNG",
+    "VehicleType": "SUV",
+    "EngineCC": 1199.0,
+    "FuelType": "CNG",
+    "ReferenceMileage": 26.99
+  },
+  {
+    "VehicleName": "Tata Altroz CNG",
+    "VehicleType": "Car",
+    "EngineCC": 1199.0,
+    "FuelType": "CNG",
+    "ReferenceMileage": 26.2
+  },
+  {
+    "VehicleName": "Tata Tiago CNG",
+    "VehicleType": "Car",
+    "EngineCC": 1199.0,
+    "FuelType": "CNG",
+    "ReferenceMileage": 26.49
+  },
+  {
+    "VehicleName": "Tata Tigor CNG",
+    "VehicleType": "Car",
+    "EngineCC": 1199.0,
+    "FuelType": "CNG",
+    "ReferenceMileage": 26.49
+  },
+  {
+    "VehicleName": "Honda Amaze Diesel",
+    "VehicleType": "Car",
+    "EngineCC": 1498.0,
+    "FuelType": "Diesel",
+    "ReferenceMileage": 24.7
+  },
+  {
+    "VehicleName": "Volkswagen Virtus 1.0",
+    "VehicleType": "Car",
+    "EngineCC": 999.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 20.8
+  },
+  {
+    "VehicleName": "Skoda Slavia 1.0",
+    "VehicleType": "Car",
+    "EngineCC": 999.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 20.3
+  },
+  {
+    "VehicleName": "Volkswagen Taigun 1.0",
+    "VehicleType": "SUV",
+    "EngineCC": 999.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 19.87
+  },
+  {
+    "VehicleName": "Skoda Kushaq 1.0",
+    "VehicleType": "SUV",
+    "EngineCC": 999.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 19.76
+  },
+  {
+    "VehicleName": "Kia Carens Diesel",
+    "VehicleType": "MPV",
+    "EngineCC": 1493.0,
+    "FuelType": "Diesel",
+    "ReferenceMileage": 21.3
+  },
+  {
+    "VehicleName": "Kia Seltos Diesel",
+    "VehicleType": "SUV",
+    "EngineCC": 1493.0,
+    "FuelType": "Diesel",
+    "ReferenceMileage": 19.1
+  },
+  {
+    "VehicleName": "MG Hector Diesel",
+    "VehicleType": "SUV",
+    "EngineCC": 1956.0,
+    "FuelType": "Diesel",
+    "ReferenceMileage": 15.6
+  },
+  {
+    "VehicleName": "Tata Harrier Dark",
+    "VehicleType": "SUV",
+    "EngineCC": 1956.0,
+    "FuelType": "Diesel",
+    "ReferenceMileage": 16.8
+  },
+  {
+    "VehicleName": "Tata Safari Dark",
+    "VehicleType": "SUV",
+    "EngineCC": 1956.0,
+    "FuelType": "Diesel",
+    "ReferenceMileage": 16.3
+  },
+  {
+    "VehicleName": "Toyota Fortuner Petrol",
+    "VehicleType": "SUV",
+    "EngineCC": 2694.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 10.0
+  },
+  {
+    "VehicleName": "Jeep Compass Petrol",
+    "VehicleType": "SUV",
+    "EngineCC": 1997.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 12.0
+  },
+  {
+    "VehicleName": "Mahindra XUV700 Petrol",
+    "VehicleType": "SUV",
+    "EngineCC": 1997.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 15.0
+  },
+  {
+    "VehicleName": "Mahindra Thar Roxx Diesel",
+    "VehicleType": "SUV",
+    "EngineCC": 2184.0,
+    "FuelType": "Diesel",
+    "ReferenceMileage": 15.0
+  },
+  {
+    "VehicleName": "Hero Splendor Plus",
+    "VehicleType": "Bike",
+    "EngineCC": 97.2,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 73.0
+  },
+  {
+    "VehicleName": "Hero Splendor Plus XTEC",
+    "VehicleType": "Bike",
+    "EngineCC": 97.2,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 73.0
+  },
+  {
+    "VehicleName": "Hero HF Deluxe",
+    "VehicleType": "Bike",
+    "EngineCC": 97.2,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 70.0
+  },
+  {
+    "VehicleName": "Hero Passion XTEC",
+    "VehicleType": "Bike",
+    "EngineCC": 113.2,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 68.0
+  },
+  {
+    "VehicleName": "Hero Glamour",
+    "VehicleType": "Bike",
+    "EngineCC": 124.7,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 63.0
+  },
+  {
+    "VehicleName": "Hero Xtreme 125R",
+    "VehicleType": "Bike",
+    "EngineCC": 124.7,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 66.0
+  },
+  {
+    "VehicleName": "Hero Xtreme 160R",
+    "VehicleType": "Bike",
+    "EngineCC": 163.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 48.0
+  },
+  {
+    "VehicleName": "Hero Xpulse 200 4V",
+    "VehicleType": "Bike",
+    "EngineCC": 199.6,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 40.0
+  },
+  {
+    "VehicleName": "Hero Mavrick 440",
+    "VehicleType": "Bike",
+    "EngineCC": 440.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 32.0
+  },
+  {
+    "VehicleName": "Hero Karizma XMR",
+    "VehicleType": "Bike",
+    "EngineCC": 210.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 41.0
+  },
+  {
+    "VehicleName": "Honda Activa 6G",
+    "VehicleType": "Scooter",
+    "EngineCC": 109.5,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 47.0
+  },
+  {
+    "VehicleName": "Honda Activa 125",
+    "VehicleType": "Scooter",
+    "EngineCC": 124.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 47.5
+  },
+  {
+    "VehicleName": "Honda Shine",
+    "VehicleType": "Bike",
+    "EngineCC": 123.9,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 55.0
+  },
+  {
+    "VehicleName": "Honda Shine 100",
+    "VehicleType": "Bike",
+    "EngineCC": 98.98,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 55.0
+  },
+  {
+    "VehicleName": "Honda SP125",
+    "VehicleType": "Bike",
+    "EngineCC": 123.94,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 65.0
+  },
+  {
+    "VehicleName": "Honda SP160",
+    "VehicleType": "Bike",
+    "EngineCC": 162.71,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 50.0
+  },
+  {
+    "VehicleName": "Honda Unicorn",
+    "VehicleType": "Bike",
+    "EngineCC": 162.7,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 50.0
+  },
+  {
+    "VehicleName": "Honda Hornet 2.0",
+    "VehicleType": "Bike",
+    "EngineCC": 184.4,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 42.0
+  },
+  {
+    "VehicleName": "Honda CB200X",
+    "VehicleType": "Bike",
+    "EngineCC": 184.4,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 42.0
+  },
+  {
+    "VehicleName": "Honda CB350",
+    "VehicleType": "Bike",
+    "EngineCC": 348.36,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 35.0
+  },
+  {
+    "VehicleName": "Honda Hness CB350",
+    "VehicleType": "Bike",
+    "EngineCC": 348.36,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 35.0
+  },
+  {
+    "VehicleName": "Honda CB350RS",
+    "VehicleType": "Bike",
+    "EngineCC": 348.36,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 35.0
+  },
+  {
+    "VehicleName": "Honda NX500",
+    "VehicleType": "Bike",
+    "EngineCC": 471.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 28.0
+  },
+  {
+    "VehicleName": "TVS Jupiter",
+    "VehicleType": "Scooter",
+    "EngineCC": 113.3,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 50.0
+  },
+  {
+    "VehicleName": "TVS Jupiter 125",
+    "VehicleType": "Scooter",
+    "EngineCC": 124.8,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 50.0
+  },
+  {
+    "VehicleName": "TVS Ntorq 125",
+    "VehicleType": "Scooter",
+    "EngineCC": 124.8,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 47.0
+  },
+  {
+    "VehicleName": "TVS Scooty Pep Plus",
+    "VehicleType": "Scooter",
+    "EngineCC": 87.8,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 50.0
+  },
+  {
+    "VehicleName": "TVS Raider 125",
+    "VehicleType": "Bike",
+    "EngineCC": 124.8,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 56.0
+  },
+  {
+    "VehicleName": "TVS Apache RTR 160",
+    "VehicleType": "Bike",
+    "EngineCC": 159.7,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 47.0
+  },
+  {
+    "VehicleName": "TVS Apache RTR 160 4V",
+    "VehicleType": "Bike",
+    "EngineCC": 159.7,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 47.0
+  },
+  {
+    "VehicleName": "TVS Apache RTR 200 4V",
+    "VehicleType": "Bike",
+    "EngineCC": 197.75,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 40.0
+  },
+  {
+    "VehicleName": "TVS Ronin",
+    "VehicleType": "Bike",
+    "EngineCC": 225.9,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 42.0
+  },
+  {
+    "VehicleName": "TVS Apache RR 310",
+    "VehicleType": "Bike",
+    "EngineCC": 312.2,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 34.0
+  },
+  {
+    "VehicleName": "Bajaj Pulsar 125",
+    "VehicleType": "Bike",
+    "EngineCC": 124.4,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 51.0
+  },
+  {
+    "VehicleName": "Bajaj Pulsar 150",
+    "VehicleType": "Bike",
+    "EngineCC": 149.5,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 47.0
+  },
+  {
+    "VehicleName": "Bajaj Pulsar NS125",
+    "VehicleType": "Bike",
+    "EngineCC": 124.45,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 46.0
+  },
+  {
+    "VehicleName": "Bajaj Pulsar NS160",
+    "VehicleType": "Bike",
+    "EngineCC": 164.82,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 40.0
+  },
+  {
+    "VehicleName": "Bajaj Pulsar NS200",
+    "VehicleType": "Bike",
+    "EngineCC": 199.5,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 40.0
+  },
+  {
+    "VehicleName": "Bajaj Pulsar N160",
+    "VehicleType": "Bike",
+    "EngineCC": 164.82,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 46.0
+  },
+  {
+    "VehicleName": "Bajaj Pulsar N250",
+    "VehicleType": "Bike",
+    "EngineCC": 249.07,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 39.0
+  },
+  {
+    "VehicleName": "Bajaj Dominar 250",
+    "VehicleType": "Bike",
+    "EngineCC": 248.77,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 32.0
+  },
+  {
+    "VehicleName": "Bajaj Dominar 400",
+    "VehicleType": "Bike",
+    "EngineCC": 373.3,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 30.0
+  },
+  {
+    "VehicleName": "Bajaj Avenger 160 Street",
+    "VehicleType": "Bike",
+    "EngineCC": 160.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 45.0
+  },
+  {
+    "VehicleName": "Bajaj Platina 100",
+    "VehicleType": "Bike",
+    "EngineCC": 102.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 70.0
+  },
+  {
+    "VehicleName": "Bajaj Platina 110",
+    "VehicleType": "Bike",
+    "EngineCC": 115.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 70.0
+  },
+  {
+    "VehicleName": "Bajaj CT110X",
+    "VehicleType": "Bike",
+    "EngineCC": 115.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 70.0
+  },
+  {
+    "VehicleName": "Royal Enfield Hunter 350",
+    "VehicleType": "Bike",
+    "EngineCC": 349.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 36.2
+  },
+  {
+    "VehicleName": "Royal Enfield Classic 350",
+    "VehicleType": "Bike",
+    "EngineCC": 349.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 41.5
+  },
+  {
+    "VehicleName": "Royal Enfield Bullet 350",
+    "VehicleType": "Bike",
+    "EngineCC": 349.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 37.0
+  },
+  {
+    "VehicleName": "Royal Enfield Meteor 350",
+    "VehicleType": "Bike",
+    "EngineCC": 349.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 41.9
+  },
+  {
+    "VehicleName": "Royal Enfield Himalayan 450",
+    "VehicleType": "Bike",
+    "EngineCC": 452.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 30.0
+  },
+  {
+    "VehicleName": "Royal Enfield Guerrilla 450",
+    "VehicleType": "Bike",
+    "EngineCC": 452.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 29.5
+  },
+  {
+    "VehicleName": "Royal Enfield Interceptor 650",
+    "VehicleType": "Bike",
+    "EngineCC": 648.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 25.0
+  },
+  {
+    "VehicleName": "KTM Duke 125",
+    "VehicleType": "Bike",
+    "EngineCC": 124.7,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 40.0
+  },
+  {
+    "VehicleName": "KTM Duke 200",
+    "VehicleType": "Bike",
+    "EngineCC": 199.5,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 35.0
+  },
+  {
+    "VehicleName": "KTM Duke 250",
+    "VehicleType": "Bike",
+    "EngineCC": 249.07,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 30.0
+  },
+  {
+    "VehicleName": "KTM Duke 390",
+    "VehicleType": "Bike",
+    "EngineCC": 398.63,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 28.0
+  },
+  {
+    "VehicleName": "KTM RC 200",
+    "VehicleType": "Bike",
+    "EngineCC": 199.5,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 35.0
+  },
+  {
+    "VehicleName": "KTM RC 390",
+    "VehicleType": "Bike",
+    "EngineCC": 373.27,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 27.0
+  },
+  {
+    "VehicleName": "Yamaha R15 V4",
+    "VehicleType": "Bike",
+    "EngineCC": 155.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 47.0
+  },
+  {
+    "VehicleName": "Yamaha MT-15 V2",
+    "VehicleType": "Bike",
+    "EngineCC": 155.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 48.0
+  },
+  {
+    "VehicleName": "Yamaha FZ-FI",
+    "VehicleType": "Bike",
+    "EngineCC": 149.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 49.0
+  },
+  {
+    "VehicleName": "Yamaha FZS-FI V4",
+    "VehicleType": "Bike",
+    "EngineCC": 149.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 46.0
+  },
+  {
+    "VehicleName": "Yamaha Aerox 155",
+    "VehicleType": "Scooter",
+    "EngineCC": 155.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 48.0
+  },
+  {
+    "VehicleName": "Yamaha RayZR 125",
+    "VehicleType": "Scooter",
+    "EngineCC": 125.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 49.0
+  },
+  {
+    "VehicleName": "Yamaha Fascino 125",
+    "VehicleType": "Scooter",
+    "EngineCC": 125.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 49.0
+  },
+  {
+    "VehicleName": "Suzuki Access 125",
+    "VehicleType": "Scooter",
+    "EngineCC": 124.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 45.0
+  },
+  {
+    "VehicleName": "Suzuki Burgman Street",
+    "VehicleType": "Scooter",
+    "EngineCC": 124.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 48.0
+  },
+  {
+    "VehicleName": "Suzuki Gixxer",
+    "VehicleType": "Bike",
+    "EngineCC": 155.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 45.0
+  },
+  {
+    "VehicleName": "Suzuki V-Strom SX",
+    "VehicleType": "Bike",
+    "EngineCC": 249.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 36.0
+  },
+  {
+    "VehicleName": "BMW G 310 R",
+    "VehicleType": "Bike",
+    "EngineCC": 313.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 30.0
+  },
+  {
+    "VehicleName": "BMW G 310 GS",
+    "VehicleType": "Bike",
+    "EngineCC": 313.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 30.0
+  },
+  {
+    "VehicleName": "Kawasaki Ninja 300",
+    "VehicleType": "Bike",
+    "EngineCC": 296.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 30.0
+  },
+  {
+    "VehicleName": "Kawasaki Ninja 500",
+    "VehicleType": "Bike",
+    "EngineCC": 451.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 23.0
+  },
+  {
+    "VehicleName": "Kawasaki Z650",
+    "VehicleType": "Bike",
+    "EngineCC": 649.0,
+    "FuelType": "Petrol",
+    "ReferenceMileage": 23.0
+  }
+]
